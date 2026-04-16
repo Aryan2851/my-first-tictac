@@ -1,0 +1,71 @@
+
+   body {
+        font-family: Arial, sans-serif;
+        background: #9806a8dc;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: white;
+    }
+     P{
+        color: rgba(0, 0, 0, 0.774);
+       text-align: start;
+        text-decoration:dotted ;
+        height: 500px;
+        width: 500px;
+        text-size-adjust: 50px;
+        text-overflow: ellipsis;
+        animation-range: 24px;
+    }
+    .game {
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+    }
+
+    .board {
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        grid-gap: 8px;
+        margin: 20px auto;
+    }
+
+    .cell {
+        width: 100px;
+        height: 100px;
+        background: #1dfb25;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 48px;
+        cursor: pointer;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .cell:hover {
+        background: #db4200;
+    }
+
+    .status {
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background: #4caf50;
+        color: white;
+    }
+
+    button:hover {
+        background: #43a047;
+    }
+  
